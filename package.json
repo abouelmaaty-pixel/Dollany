@@ -1,0 +1,7 @@
+{
+  "name": "dalni-demo",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22.13.0 <23" },
+  "scripts": { "start": "node --disable-warning=ExperimentalWarning server.js" }
+}
